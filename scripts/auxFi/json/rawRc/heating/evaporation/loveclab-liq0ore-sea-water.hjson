@@ -1,0 +1,16 @@
+type: heating.evaporation
+
+tempReq: loveclab-liq0ore-sea-water
+
+liqI: loveclab-liq0ore-sea-water
+
+bo: [
+    loveclab-item0was-dregs
+    0.25, 0.5
+]
+co: [
+    loveclab-gas0misc-steam
+    0.75
+    loveclab-liq0was-bittern
+    0.25
+]
