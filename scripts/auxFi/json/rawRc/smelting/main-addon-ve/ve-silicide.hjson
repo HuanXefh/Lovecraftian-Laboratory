@@ -1,0 +1,16 @@
+type: smelting.main
+mod: ve
+
+tempReq: 1800.0
+
+bi: [
+    ve-quartz
+    1.0, 1.0
+    coal
+    3.0, 1.0
+]
+
+bo: [
+    ve-silicide
+    1.66666667, 1.0
+]

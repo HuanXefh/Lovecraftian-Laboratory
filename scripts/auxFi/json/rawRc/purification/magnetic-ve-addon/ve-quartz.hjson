@@ -1,0 +1,14 @@
+type: purification.magnetic
+mod: ve
+
+bi: [
+    ve-red-soil
+    2.0, 1.0
+]
+
+bo: [
+    ve-quartz
+    0.6, 0.6
+    loveclab-item0was-dust
+    0.25, 0.5
+]

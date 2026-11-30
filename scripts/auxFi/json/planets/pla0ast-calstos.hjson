@@ -29,6 +29,8 @@
 */
 
 
+    minZoom: 2.0
+    maxZoom: 3.0
     radius: 0.4
     generator: {}
 

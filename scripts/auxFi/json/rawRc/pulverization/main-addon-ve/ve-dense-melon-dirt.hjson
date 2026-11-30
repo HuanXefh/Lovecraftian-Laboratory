@@ -1,0 +1,20 @@
+type: pulverization.main
+mod: ve
+
+keyCt: ve-melon-dirt
+
+bi: [
+    ve-melon-dirt
+    1.0, 1.0
+    graphite
+    0.1, 0.5
+]
+
+bo: [
+    ve-dense-melon-dirt
+    0.2, 0.5
+]
+co: [
+    water
+    1.66666667
+]

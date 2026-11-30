@@ -29,6 +29,8 @@
 */
 
 
+    minZoom: 0.5
+    maxZoom: 2.0
     radius: 6.2
     atmosphereColor: "febd90"
     atmosphereRadIn: 0.0

@@ -6,7 +6,7 @@
 
 
     research: {
-        parent: loveclab-gas0chem-nitrogen
+        parent: loveclab-gas0misc-air
         objectives: []
     }
 

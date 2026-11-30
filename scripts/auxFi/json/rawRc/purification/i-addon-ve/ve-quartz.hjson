@@ -1,0 +1,14 @@
+type: purification.i
+mod: ve
+
+bi: [
+    sand
+    2.0, 1.0
+]
+
+bo: [
+    ve-quartz
+    1.0, 1.0
+    loveclab-item0was-dust
+    0.25, 0.25
+]

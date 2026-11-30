@@ -1,0 +1,20 @@
+type: mixing.alloying
+mod: ve
+
+tempReq: 900.0
+
+bi: [
+    copper
+    1.0, 1.0
+    thorium
+    0.4, 0.4
+]
+ci: [
+    water
+    0.4
+]
+
+bo: [
+    ve-dense-alloy
+    1.0, 1.0
+]

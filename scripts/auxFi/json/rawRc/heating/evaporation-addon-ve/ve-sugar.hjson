@@ -1,0 +1,11 @@
+type: heating.evaporation
+mod: ve
+
+tempReq: ve-melon-water
+
+liqI: ve-melon-water
+
+bo: [
+    ve-sugar
+    0.5, 1.0
+]

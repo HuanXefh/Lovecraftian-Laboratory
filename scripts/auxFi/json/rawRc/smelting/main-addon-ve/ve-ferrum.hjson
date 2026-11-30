@@ -1,0 +1,18 @@
+type: smelting.main
+mod: ve
+
+tempReq: 1600.0
+
+bi: [
+    ve-red-soil
+    1.25, 1.0
+    coal
+    0.75, 0.75
+]
+
+bo: [
+    ve-ferrum
+    1.0, 0.5
+    sand
+    0.5, 0.5
+]

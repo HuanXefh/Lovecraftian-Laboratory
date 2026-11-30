@@ -1,0 +1,16 @@
+type: mixing.liquid
+mod: ve
+
+bi: [
+    ve-melon-dirt
+    0.5, 1.0
+]
+ci: [
+    water
+    1.0
+]
+
+co: [
+    ve-melon-water
+    1.0
+]

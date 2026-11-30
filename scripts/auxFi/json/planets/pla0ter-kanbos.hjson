@@ -31,6 +31,8 @@
 
 
     visible: true
+    minZoom: 0.9
+    maxZoom: 2.0
     radius: 0.4
     hasAtmosphere: false
     atmosphereColor: "ffffff"

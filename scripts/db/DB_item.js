@@ -183,6 +183,9 @@ const db = {
 
             "loveclab-item0int-moss-dried", 1.0,
 
+            "ve-plant-matter", 0.5,
+            "ve-dense-melon-dirt", 1.0,
+
         ],
 
 
