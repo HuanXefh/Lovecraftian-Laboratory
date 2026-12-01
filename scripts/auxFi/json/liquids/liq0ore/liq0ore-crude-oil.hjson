@@ -18,5 +18,6 @@
 */
 
 
+    fluidGroup: oil
     flammability: 1.0
     effect: tarred

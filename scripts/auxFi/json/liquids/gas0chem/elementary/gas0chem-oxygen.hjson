@@ -18,5 +18,6 @@
 */
 
 
+    fluidTags: oxidative
     explosiveness: 0.85
     gas: true

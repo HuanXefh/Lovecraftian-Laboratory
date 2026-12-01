@@ -18,4 +18,9 @@
 */
 
 
+    fluidGroup: acidGas
+    fluidTags: [
+        oxidative
+        dehydrative
+    ]
     gas: true

@@ -18,4 +18,5 @@
 */
 
 
+    fluidGroup: acidGas
     gas: true

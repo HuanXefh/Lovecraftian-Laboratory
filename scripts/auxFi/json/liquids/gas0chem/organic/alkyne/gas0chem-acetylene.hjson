@@ -18,6 +18,7 @@
 */
 
 
+    fluidTags: acetylene
     flammability: 1.0
     explosiveness: 3.0
     gas: true
