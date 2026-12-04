@@ -1,0 +1,7 @@
+type: filtration.centrifugal
+
+
+liqI: loveclab-liq0int0susp-sodium-chloride
+
+itemO: loveclab-item0chem-sodium-chloride
+liqO: loveclab-liq0int-purified-brine

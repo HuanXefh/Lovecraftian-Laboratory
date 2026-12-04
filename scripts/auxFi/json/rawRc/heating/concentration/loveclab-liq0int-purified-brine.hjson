@@ -2,7 +2,7 @@ type: heating.concentration
 
 tempReq: loveclab-liq0ore-water
 
-liqI: loveclab-liq0int0sol-sodium-chloride
+liqI: loveclab-liq0int-purified-brine
 
 co: [
     loveclab-liq0int0susp-sodium-chloride
