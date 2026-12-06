@@ -31,6 +31,7 @@
     require("loveclab/ct/CT_RS_solutionLiquid");
     require("loveclab/ct/CT_RS_suspensionLiquid");
     require("loveclab/ct/CT_RS_dilutedSlurryLiquid");
+    require("loveclab/ct/CT_RS_slurryLiquid");
     require("loveclab/ct/CT_RS_crudeGas");
 
 
