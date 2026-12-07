@@ -6,7 +6,7 @@
 
 
     if(!checkVersion("loveclab", [
-        "lovec", "101.5.26120401",
+        "lovec", "101.5.26120701",
     ])) throw new Error("Failed loading LovecLab due to version mismatch");
 
 
