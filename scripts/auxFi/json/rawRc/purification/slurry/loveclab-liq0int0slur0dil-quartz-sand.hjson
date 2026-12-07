@@ -1,0 +1,13 @@
+type: purification.slurry
+
+ci: [
+    loveclab-liq0int0slur0dil-quartz-sand
+    2.0
+]
+
+co: [
+    loveclab-liq0int0slur-quartz-sand
+    1.0
+    loveclab-liq0was-waste-slurry
+    1.0
+]

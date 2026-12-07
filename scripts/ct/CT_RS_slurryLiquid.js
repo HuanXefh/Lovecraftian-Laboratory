@@ -27,3 +27,11 @@
             intmdParent: "loveclab-item0chem-silica-sand",
         }),
     );
+
+
+    const liq0int0slur_quartzSand = extendBase(
+        RS_slurryLiquid, "liq0int0slur-quartz-sand",
+        RS_slurryLiquid.build({
+            intmdParent: "loveclab-item0chem-quartz-sand",
+        }),
+    );

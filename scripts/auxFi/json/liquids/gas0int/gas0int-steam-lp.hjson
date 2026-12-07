@@ -5,4 +5,11 @@
 */
 
 
+    recipeGroup: [
+        "steam"
+        {
+            name: "hot steam"
+            amtScl: 4.0
+        }
+    ]
     gas: true

@@ -18,4 +18,5 @@
 */
 
 
+    recipeGroup: "inert gas"
     gas: true

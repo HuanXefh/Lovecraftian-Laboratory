@@ -1,0 +1,15 @@
+type: mixing.sedimentation
+
+bi: [
+    loveclab-item0int0chunks-silica-stone
+    1.0, 1.0
+]
+ci: [
+    loveclab-liq0ore-water
+    2.0
+]
+
+co: [
+    loveclab-liq0int0slur0dil-quartz-sand
+    2.0
+]

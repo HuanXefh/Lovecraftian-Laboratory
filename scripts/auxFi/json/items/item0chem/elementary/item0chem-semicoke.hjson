@@ -18,4 +18,8 @@
 */
 
 
+    recipeGroup: {
+        name: "coke"
+        amtScl: 1.5
+    }
     flammability: 0.5

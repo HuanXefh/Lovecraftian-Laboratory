@@ -6,4 +6,5 @@
 
 
     fluidGroup: baseAq
+    recipeGroup: "lye"
     effect: loveclab-sta0liq-basic-iii

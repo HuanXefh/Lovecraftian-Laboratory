@@ -18,4 +18,5 @@
 */
 
 
+    recipeGroup: "carbon"
     flammability: 0.5

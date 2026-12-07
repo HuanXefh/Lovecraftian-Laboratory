@@ -18,6 +18,10 @@
 */
 
 
+    recipeGroup: {
+        name: "oxygen"
+        amtScl: 6.0
+    }
     heatCapacity: 0.4
     coolant: true
     gas: true

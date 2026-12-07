@@ -18,4 +18,9 @@
 */
 
 
+    recipeGroup: {
+        name: "carbon"
+        amtScl: 3.0
+        pScl: 0.5
+    }
     flammability: 1.0
