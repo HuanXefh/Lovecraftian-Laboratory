@@ -1,7 +1,7 @@
 type: mixing.sedimentation
 
 bi: [
-    loveclab-item0int0dust0p1-sand
+    GROUP: sand (p-dust)
     1.0, 1.0
 ]
 ci: [
