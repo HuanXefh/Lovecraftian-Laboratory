@@ -18,6 +18,17 @@
     /* <------------------------------ liq0int0susp (water) ------------------------------> */
 
 
+    /* nitrogen */
+
+
+    const liq0int0susp_niter = extendBase(
+        RS_suspensionLiquid, "liq0int0susp-niter",
+        RS_suspensionLiquid.build({
+            intmdParent: "loveclab-item0ore-niter",
+        }),
+    );
+
+
     /* sodium */
 
 

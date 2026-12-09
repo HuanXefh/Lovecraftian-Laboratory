@@ -19,7 +19,7 @@
 
 
     recipeGroup: {
-        name: "sodium carbonate"
+        name: "soda"
         amtScl: 2.0
     }
     lowPriority: true

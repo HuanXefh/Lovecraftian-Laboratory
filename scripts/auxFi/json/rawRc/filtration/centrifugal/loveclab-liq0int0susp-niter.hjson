@@ -1,0 +1,7 @@
+type: filtration.centrifugal
+
+
+liqI: loveclab-liq0int0susp-niter
+
+itemO: loveclab-item0chem-potassium-nitrate
+liqO: loveclab-liq0int0sol-niter

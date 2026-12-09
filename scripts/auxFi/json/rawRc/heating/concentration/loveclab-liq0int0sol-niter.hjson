@@ -1,0 +1,12 @@
+type: heating.concentration
+
+tempReq: loveclab-liq0ore-water
+
+liqI: loveclab-liq0int0sol-niter
+
+co: [
+    loveclab-liq0int0susp-niter
+    0.5
+    loveclab-gas0misc-steam
+    0.5
+]

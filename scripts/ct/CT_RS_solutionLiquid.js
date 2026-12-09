@@ -29,6 +29,18 @@
     );
 
 
+    /* nitrogen */
+
+
+    const liq0int0sol_niter = extendBase(
+        RS_solutionLiquid, "liq0int0sol-niter",
+        RS_solutionLiquid.build({
+            intmdParent: "loveclab-item0ore-niter",
+            skipRecipeAssign: true,
+        }),
+    );
+
+
     /* potassium */
 
 

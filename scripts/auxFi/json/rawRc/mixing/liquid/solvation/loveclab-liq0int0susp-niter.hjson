@@ -1,0 +1,11 @@
+type: mixing.liquid
+
+bi: [
+    loveclab-item0ore-niter
+    1.0, 1.0
+]
+ci: [
+    loveclab-liq0ore-water
+    1.0
+]
+liqO: loveclab-liq0int0susp-niter
