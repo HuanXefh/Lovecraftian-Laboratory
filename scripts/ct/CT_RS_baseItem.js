@@ -523,6 +523,16 @@
     /* potassium */
 
 
+    const item0chem_potassiumCarbonate = extendBase(
+        RS_baseItem, "item0chem-potassium-carbonate",
+    );
+
+
+    const item0chem_potassiumBicarbonate = extendBase(
+        RS_baseItem, "item0chem-potassium-bicarbonate",
+    );
+
+
     const item0chem_potassiumChloride = extendBase(
         RS_baseItem, "item0chem-potassium-chloride",
     );
@@ -557,6 +567,16 @@
 
 
     /* sodium */
+
+
+    const item0chem_sodiumCarbonate = extendBase(
+        RS_baseItem, "item0chem-sodium-carbonate",
+    );
+
+
+    const item0chem_sodiumBicarbonate = extendBase(
+        RS_baseItem, "item0chem-sodium-bicarbonate",
+    );
 
 
     const item0chem_sodiumChloride = extendBase(

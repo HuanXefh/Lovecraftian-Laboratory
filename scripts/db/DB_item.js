@@ -194,7 +194,23 @@ const db = {
 
         basic: [
 
+            /* <------------------------------ item0chem (inorganic) ------------------------------> */
+
+            /* calcium */
+
             "loveclab-item0chem-slaked-lime",
+
+            /* potassium */
+
+            "loveclab-item0chem-potassium-carbonate",
+            "loveclab-item0chem-potassium-bicarbonate",
+            "loveclab-item0chem-potassium-hydroxide",
+
+            /* sodium */
+
+            "loveclab-item0chem-sodium-carbonate",
+            "loveclab-item0chem-sodium-bicarbonate",
+            "loveclab-item0chem-sodium-hydroxide",
 
         ],
 

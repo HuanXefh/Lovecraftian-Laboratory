@@ -13,7 +13,21 @@ const db = {
     material: [],
 
 
-    denaturingTarget: [],
+    denaturingTarget: [
+
+        /* <------------------------------ item0chem (inorganic) ------------------------------> */
+
+        /* potassium */
+
+        "loveclab-item0chem-potassium-carbonate", "loveclab-item0chem-potassium-bicarbonate",
+        "loveclab-item0chem-potassium-hydroxide", "loveclab-item0chem-potassium-carbonate",
+
+        /* sodium */
+
+        "loveclab-item0chem-sodium-carbonate", "loveclab-item0chem-sodium-bicarbonate",
+        "loveclab-item0chem-sodium-hydroxide", "loveclab-item0chem-sodium-carbonate",
+
+    ],
 
 
     solvationTarget: {

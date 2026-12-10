@@ -12,6 +12,8 @@ loveclab-item0chem-molybdenum-trioxide: MoO3
 
 /* potassium */
 
+loveclab-item0chem-potassium-carbonate: K2CO3
+loveclab-item0chem-potassium-bicarbonate: KHCO3
 loveclab-item0chem-potassium-chloride: KCl
 loveclab-item0chem-potassium-hydroxide: KOH
 loveclab-item0chem-potassium-nitrate: KNO3
@@ -19,6 +21,8 @@ loveclab-item0chem-potassium-nitrite: KNO2
 
 /* sodium */
 
+loveclab-item0chem-sodium-carbonate: Na2CO3
+loveclab-item0chem-sodium-bicarbonate: NaHCO3
 loveclab-item0chem-sodium-chloride: NaCl
 loveclab-item0chem-sodium-hydroxide: NaOH
 loveclab-item0chem-sodium-nitrate: NaNO3
