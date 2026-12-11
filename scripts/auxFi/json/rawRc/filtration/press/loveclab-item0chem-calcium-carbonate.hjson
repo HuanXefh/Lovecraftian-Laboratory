@@ -1,0 +1,11 @@
+type: filtration.press
+
+keyCt: loveclab-liq0int0slur-white-mud
+
+liqI: loveclab-liq0int0slur-white-mud
+
+bo: [
+    loveclab-item0chem-calcium-carbonate
+    2.0, 1.0
+]
+liqO: loveclab-liq0int0sol-lye

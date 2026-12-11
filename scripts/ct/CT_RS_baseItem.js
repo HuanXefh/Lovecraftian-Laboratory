@@ -504,6 +504,11 @@
     );
 
 
+    const item0chem_calciumCarbonate = extendBase(
+        RS_baseItem, "item0chem-calcium-carbonate",
+    );
+
+
     /* magnesium */
 
 

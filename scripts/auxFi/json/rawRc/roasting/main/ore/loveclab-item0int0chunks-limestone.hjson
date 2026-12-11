@@ -1,8 +1,17 @@
 type: roasting.main
 
 tempReq: 850.0
+tempAllowed: 1200.0
 
-itemI: loveclab-item0int0chunks-limestone
+bi: [
+    [
+        loveclab-item0int0chunks-limestone
+        1.5, 1.0
+        loveclab-item0chem-calcium-carbonate
+        1.0, 1.0
+    ]
+    -1.0, -1.0
+]
 
 itemO: loveclab-item0chem-lime
 liqO: loveclab-gas0chem-carbon-dioxide

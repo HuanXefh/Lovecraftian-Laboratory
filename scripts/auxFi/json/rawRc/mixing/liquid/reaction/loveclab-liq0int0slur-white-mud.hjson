@@ -1,0 +1,26 @@
+type: mixing.liquid
+
+bi: [
+    [
+        loveclab-item0ore-trona
+        2.0, 0.5
+        loveclab-item0chem-sodium-carbonate
+        1.0, 0.5
+        loveclab-item0chem-sodium-bicarbonate
+        1.0, 0.5
+    ]
+    -1.0, -1.0
+]
+ci: [
+    loveclab-liq0int0sol-slaked-lime
+    1.0
+]
+aux: [
+    loveclab-aux0aux-heat-exchange
+    0.01666667
+]
+
+co: [
+    loveclab-liq0int0slur0dil-white-mud
+    1.0
+]

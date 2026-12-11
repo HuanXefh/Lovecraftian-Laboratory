@@ -18,6 +18,20 @@
     /* <------------------------------ liq0int0slur0dil ------------------------------> */
 
 
+    /* calcium */
+
+
+    const liq0int0slur0dil_whiteMud = extendBase(
+        RS_dilutedSlurryLiquid, "liq0int0slur0dil-white-mud",
+        RS_dilutedSlurryLiquid.build({
+            intmdParent: "loveclab-item0chem-calcium-carbonate",
+            extraIntmdParents: [
+                "loveclab-item0chem-sodium-hydroxide",
+            ],
+        }),
+    );
+
+
     /* silica */
 
 

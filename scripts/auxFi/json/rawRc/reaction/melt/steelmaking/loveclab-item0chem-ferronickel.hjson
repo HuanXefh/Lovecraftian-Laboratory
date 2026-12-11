@@ -17,6 +17,8 @@ bi: [
     [
         loveclab-item0ore-limestone
         1.5, 0.5
+        loveclab-item0chem-calcium-carbonate
+        1.125, 0.5
         loveclab-item0chem-lime
         0.75, 0.5
     ]

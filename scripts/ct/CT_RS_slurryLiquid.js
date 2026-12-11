@@ -18,6 +18,20 @@
     /* <------------------------------ liq0int0slur ------------------------------> */
 
 
+    /* calcium */
+
+
+    const liq0int0slur_whiteMud = extendBase(
+        RS_slurryLiquid, "liq0int0slur-white-mud",
+        RS_slurryLiquid.build({
+            intmdParent: "loveclab-item0chem-calcium-carbonate",
+            extraIntmdParents: [
+                "loveclab-item0chem-sodium-hydroxide",
+            ],
+        }),
+    );
+
+
     /* silica */
 
 

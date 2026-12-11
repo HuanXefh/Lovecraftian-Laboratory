@@ -77,12 +77,7 @@
     const aux0aux_liquidMixing = extendBase(
         RS_abstractFluid, "aux0aux-liquid-mixing",
     );
-
-
-    const aux0aux_materialLifting = extendBase(
-        RS_abstractFluid, "aux0aux-material-lifting",
-    );
-
+    
 
     const aux0aux_meltCooling = extendBase(
         RS_abstractFluid, "aux0aux-melt-cooling",

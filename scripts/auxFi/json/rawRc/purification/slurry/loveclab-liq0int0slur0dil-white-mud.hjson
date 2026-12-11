@@ -1,0 +1,13 @@
+type: purification.slurry
+
+ci: [
+    loveclab-liq0int0slur0dil-white-mud
+    2.0
+]
+
+co: [
+    loveclab-liq0int0slur-white-mud
+    1.0
+    loveclab-liq0int0sol-lye
+    1.0
+]
