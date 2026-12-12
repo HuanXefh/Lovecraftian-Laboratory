@@ -35,7 +35,7 @@
 */
 
 
-    liquidDrop: loveclab-liq0ore-water
+    liquidDrop: loveclab-liq0ore-muddy-water
     attributes: {
         lovec-attr0env-growth: 1.25
     }

@@ -142,6 +142,7 @@ loveclab-item0ore-zircon: 8
 /* <------------------------------ misc ------------------------------> */
 
 loveclab-item0ore-clay: 1
+loveclab-item0ore-dirt: 0
 loveclab-item0ore-sand: 0
 loveclab-item0ore-sand-river: 0
 loveclab-item0ore-sand-sea: 0

@@ -31,6 +31,11 @@
     );
 
 
+    const liq0ore_muddyWater = extendBase(
+        RS_baseFluid, "liq0ore-muddy-water",
+    );
+
+
     const liq0ore_seaWater = extendBase(
         RS_baseFluid, "liq0ore-sea-water",
     );

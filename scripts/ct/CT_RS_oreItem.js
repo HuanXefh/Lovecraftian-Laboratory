@@ -371,6 +371,11 @@
     );
 
 
+    const item0ore_dirt = extendBase(
+        RS_oreItem, "item0ore-dirt",
+    );
+
+
     const item0ore_sand = extendBase(
         RS_oreItem, "item0ore-sand",
     );

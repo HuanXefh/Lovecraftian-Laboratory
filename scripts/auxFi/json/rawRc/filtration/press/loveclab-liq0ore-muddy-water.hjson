@@ -1,0 +1,9 @@
+type: filtration.press
+
+liqI: loveclab-liq0ore-muddy-water
+
+bo: [
+    loveclab-item0ore-dirt
+    1.5, 0.5
+]
+liqO: loveclab-liq0ore-water

@@ -6,7 +6,7 @@
 
 
     research: {
-        parent: loveclab-liq0ore-water
+        parent: loveclab-liq0ore-muddy-water
         objectives: []
     }
 
