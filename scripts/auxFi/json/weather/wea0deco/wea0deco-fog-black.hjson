@@ -22,7 +22,7 @@
     particleRegion: lovec-efr-shadow
     color: "ffffff"
     minAlpha: 0.01
-    maxAlpha: 0.14
+    maxAlpha: 0.1
     density: 16000.0
     baseSpeed: 15.0
     sinSclMin: 60.0

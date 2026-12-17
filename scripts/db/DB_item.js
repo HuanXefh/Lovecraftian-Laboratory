@@ -18,7 +18,7 @@ const db = {
                 "loveclab-item0bio-timber", [18.0, 5.0],
                 "loveclab-item0bio-sawdust", [4.0, 8.0],
                 "loveclab-item0bio-biomass-powder", [4.0, 8.0],
-                "loveclab-item0bio-charcoal", [10.0, 10.0],
+                "loveclab-item0bio-charcoal", [10.0, 11.0],
                 "loveclab-item0bio-hypha-rod", [5.0, 7.5],
 
                 /* <------------------------------ item0cons ------------------------------> */
@@ -33,7 +33,7 @@ const db = {
                 "loveclab-item0chem-peat", [4.0, 6.0],
                 "loveclab-item0chem-lignite", [6.0, 6.5],
                 "loveclab-item0chem-coal", [15.0, 8.0],
-                "loveclab-item0chem-anthracite", [10.0, 11.5],
+                "loveclab-item0chem-anthracite", [10.0, 12.0],
                 "loveclab-item0chem-semicoke", [15.0, 9.0],
                 "loveclab-item0chem-coke", [15.0, 12.5],
 
